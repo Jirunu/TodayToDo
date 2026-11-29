@@ -160,5 +160,23 @@
     },
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-11-30": {
+    "concepts": [
+      {
+        "name": "BFS와 DFS",
+        "subject": "알고리즘",
+        "related": []
+      }
+    ],
+    "problem": {
+      "id": 21938,
+      "title": "영상처리",
+      "tag": "graph_traversal",
+      "reason": "linked",
+      "level": 9
+    },
+    "keywords_added": [],
+    "usage": {}
   }
 }

@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-01",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "최단 경로 (다익스트라)",
+      "subject": "알고리즘",
+      "from_news": false,
+      "explanation": [
+        "한 정점에서 다른 모든 정점까지의 최단 거리를 구하는 알고리즘이다",
+        "우선순위 큐로 가장 가까운 정점을 꺼내 이웃 거리를 갱신하며 O(E log V)다",
+        "음수 간선이 있으면 쓸 수 없고, 그때는 벨만-포드를 쓴다"
+      ],
+      "interview_question": "다익스트라가 음수 간선에서 틀린 답을 내는 이유는?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "O/X: 다익스트라는 음수 가중치 간선이 있어도 동작한다",
+      "answer": "X",
+      "why": "이미 확정한 거리가 나중에 더 줄어들 수 있다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-11-30",
+      "names": [
+        "BFS와 DFS"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-11-24",
+      "names": [
+        "이진 탐색 트리와 균형 트리"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-21",
+      "problem": {
+        "id": 2257,
+        "title": "화학식량",
+        "tag": "stack",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "problem": {
+        "id": 14171,
+        "title": "Cities and States",
+        "tag": "hashing",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "problem": {
+        "id": 23843,
+        "title": "콘센트",
+        "tag": "priority_queue",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "problem": {
+        "id": 21939,
+        "title": "문제 추천 시스템 Version 1",
+        "tag": "tree_set",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "problem": {
+        "id": 22856,
+        "title": "트리 순회",
+        "tag": "trees",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "problem": {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "tag": "trie",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "problem": {
+        "id": 2608,
+        "title": "로마 숫자",
+        "tag": "math",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "DoorDash, 정확도 손실 없이 LLM 검색 비용 98% 절감",
+      "link": "https://news.hada.io/topic?id=38152",
+      "source": "GeekNews",
+      "one_line": "DoorDash는 추론과 검색을 분리한 DSG(Decoupled Search Grounding) 를 구축해 검색 의도 이해(QIU) 평가에서 내장 검색과 같거나 소폭 높은 정확도를 유지하면서 검색 비용을 98% 이상"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "link": "https://cirg.org/statements/1/?dedupe",
+      "source": "Hacker News",
+      "one_line": "Hacker News 277점 · 댓글 177개"
+    },
+    {
+      "title": "British Airways, SSL 인증서 만료로 오늘 Wi-Fi 이용 불가",
+      "link": "https://news.hada.io/topic?id=38154",
+      "source": "GeekNews",
+      "one_line": "Andrew J Scott이 당일 British Airways 기내 Wi-Fi 를 이용할 수 없었다고 전함 Scott이 지목한 장애 원인은 SSL 인증서 만료 이며, 인증서는 나흘 전에 만료됐다고 함 Scott은 해"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "Hacker News",
+      "one_line": "Hacker News 148점 · 댓글 58개"
+    },
+    {
+      "title": "AI는 이제 나보다 똑똑하다",
+      "link": "https://news.hada.io/topic?id=38148",
+      "source": "GeekNews",
+      "one_line": "tinygrad를 만든 조지 호츠(지오핫)는 작은 코드 블록에서는 Astra 6.2가, GPU 커널 작성에서는 Gemini Neon이 자신보다 나은 결과 를 냈다고 봄. 같은 프로그래밍 과제를 맡긴 모델 중 Astr"
+    }
+  ],
+  "mode": "basic"
+}

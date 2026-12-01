@@ -178,5 +178,17 @@
     },
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-01": {
+    "concepts": [
+      {
+        "name": "최단 경로 (다익스트라)",
+        "subject": "알고리즘",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

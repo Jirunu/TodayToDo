@@ -202,5 +202,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-03": {
+    "concepts": [
+      {
+        "name": "그리디",
+        "subject": "알고리즘",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

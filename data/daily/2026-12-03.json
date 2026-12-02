@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-03",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "그리디",
+      "subject": "알고리즘",
+      "from_news": false,
+      "explanation": [
+        "매 순간 가장 좋아 보이는 선택을 하는 방식이다",
+        "그 선택이 전체 최적해로 이어진다는 증명(탐욕 선택 속성)이 있어야 맞다",
+        "회의실 배정, 최소 신장 트리(크루스칼), 거스름돈(특정 단위)에서 쓰인다"
+      ],
+      "interview_question": "그리디가 항상 최적해를 보장하지 않는 예를 들어 보세요.",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "O/X: 동전 단위가 1, 3, 4원이면 6원을 그리디로 거슬러도 최소 개수다",
+      "answer": "X",
+      "why": "그리디는 4+1+1(3개), 최적은 3+3(2개)"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-02",
+      "names": [
+        "동적 계획법"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-11-26",
+      "names": [
+        "트라이"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-21",
+      "problem": {
+        "id": 2257,
+        "title": "화학식량",
+        "tag": "stack",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "problem": {
+        "id": 14171,
+        "title": "Cities and States",
+        "tag": "hashing",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "problem": {
+        "id": 23843,
+        "title": "콘센트",
+        "tag": "priority_queue",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "problem": {
+        "id": 21939,
+        "title": "문제 추천 시스템 Version 1",
+        "tag": "tree_set",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "problem": {
+        "id": 22856,
+        "title": "트리 순회",
+        "tag": "trees",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "problem": {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "tag": "trie",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "problem": {
+        "id": 2608,
+        "title": "로마 숫자",
+        "tag": "math",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
+      "link": "https://news.hada.io/topic?id=38242",
+      "source": "GeekNews",
+      "one_line": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.d"
+    },
+    {
+      "title": "Datadog State of Java Report",
+      "link": "https://www.datadoghq.com/state-of-java/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 4점 · 댓글 1개"
+    },
+    {
+      "title": "Tecolot - macOS 네이티브 터미널",
+      "link": "https://news.hada.io/topic?id=38250",
+      "source": "GeekNews",
+      "one_line": "Tecolot 은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함 CoreText 로 "
+    },
+    {
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 403점 · 댓글 260개"
+    },
+    {
+      "title": "OpenMono: 오픈 소스 고정폭 글꼴",
+      "link": "https://news.hada.io/topic?id=38249",
+      "source": "GeekNews",
+      "one_line": "OpenMono 는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함 Iosevka의 맞춤 빌드 이며, 기존 글자 형태 중 92가지 선택을 "
+    }
+  ],
+  "mode": "basic"
+}

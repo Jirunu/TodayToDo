@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-02",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "동적 계획법",
+      "subject": "알고리즘",
+      "from_news": false,
+      "explanation": [
+        "큰 문제를 겹치는 작은 문제로 나누고, 작은 문제의 답을 저장해 다시 계산하지 않는다",
+        "점화식을 세우는 것이 핵심이며, 위에서 내려가는 메모이제이션과 아래서 쌓는 테이블 방식이 있다",
+        "최적 부분 구조와 중복 부분 문제가 있을 때 쓸 수 있다"
+      ],
+      "interview_question": "피보나치 수를 재귀로만 구하면 느린 이유와 개선 방법은?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "DP를 적용하기 위한 두 가지 조건은?",
+      "answer": "최적 부분 구조, 중복 부분 문제",
+      "why": "부분 답으로 전체 답을 만들고, 같은 부분 문제가 반복되어야 저장 효과가 있다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-01",
+      "names": [
+        "최단 경로 (다익스트라)"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-11-25",
+      "names": [
+        "B-Tree와 B+Tree"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-21",
+      "problem": {
+        "id": 2257,
+        "title": "화학식량",
+        "tag": "stack",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "problem": {
+        "id": 14171,
+        "title": "Cities and States",
+        "tag": "hashing",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "problem": {
+        "id": 23843,
+        "title": "콘센트",
+        "tag": "priority_queue",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "problem": {
+        "id": 21939,
+        "title": "문제 추천 시스템 Version 1",
+        "tag": "tree_set",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "problem": {
+        "id": 22856,
+        "title": "트리 순회",
+        "tag": "trees",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "problem": {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "tag": "trie",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "problem": {
+        "id": 2608,
+        "title": "로마 숫자",
+        "tag": "math",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
+      "link": "https://news.hada.io/topic?id=38242",
+      "source": "GeekNews",
+      "one_line": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.d"
+    },
+    {
+      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "link": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 121점 · 댓글 33개"
+    },
+    {
+      "title": "슬롭 코드 패턴 총정리",
+      "link": "https://news.hada.io/topic?id=38212",
+      "source": "GeekNews",
+      "one_line": "슬롭(slop) 은 겉보기엔 멀쩡하지만 코드만 늘리고 유지보수를 어렵게 만드는 코드를 뜻함. AI가 작성한 코드에서 발견한 패턴을 위험도와 수정 방법까지 함께 정리함 불필요한 추상화 는 목적이 불분명한 저수준 클래스"
+    },
+    {
+      "title": "The cost of misdiagnosing a performance problem",
+      "link": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
+      "source": "Hacker News",
+      "one_line": "Hacker News 32점 · 댓글 5개"
+    },
+    {
+      "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
+      "link": "https://news.hada.io/topic?id=38239",
+      "source": "GeekNews",
+      "one_line": "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, 메일 입력 없이 콘"
+    }
+  ],
+  "mode": "basic"
+}

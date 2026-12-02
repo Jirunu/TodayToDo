@@ -190,5 +190,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-02": {
+    "concepts": [
+      {
+        "name": "동적 계획법",
+        "subject": "알고리즘",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

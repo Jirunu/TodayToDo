@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-04",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "프로세스와 스레드",
+      "subject": "운영체제",
+      "from_news": false,
+      "explanation": [
+        "프로세스는 실행 중인 프로그램으로 코드·데이터·힙·스택을 가진 독립된 메모리 공간이다",
+        "스레드는 프로세스 안의 실행 흐름으로, 스택만 따로 갖고 코드·데이터·힙은 공유한다",
+        "스레드는 생성·전환이 가볍지만 공유 자원 때문에 동기화가 필요하다"
+      ],
+      "interview_question": "멀티 프로세스와 멀티 스레드의 장단점을 비교해 보세요.",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "O/X: 같은 프로세스의 스레드들은 힙 영역을 공유한다",
+      "answer": "O",
+      "why": "스택만 스레드마다 따로 갖는다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-03",
+      "names": [
+        "그리디"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-11-27",
+      "names": [
+        "시간 복잡도와 Big-O"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-21",
+      "problem": {
+        "id": 2257,
+        "title": "화학식량",
+        "tag": "stack",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "problem": {
+        "id": 14171,
+        "title": "Cities and States",
+        "tag": "hashing",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "problem": {
+        "id": 23843,
+        "title": "콘센트",
+        "tag": "priority_queue",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "problem": {
+        "id": 21939,
+        "title": "문제 추천 시스템 Version 1",
+        "tag": "tree_set",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "problem": {
+        "id": 22856,
+        "title": "트리 순회",
+        "tag": "trees",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "problem": {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "tag": "trie",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "problem": {
+        "id": 2608,
+        "title": "로마 숫자",
+        "tag": "math",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Laravel Go - Go용 풀스택 웹 프레임워크",
+      "link": "https://news.hada.io/topic?id=38292",
+      "source": "GeekNews",
+      "one_line": "Laravel for Go 는 규모가 크고 견고한 애플리케이션 개발을 위한 풀스택 웹 프레임워크로, 현대 웹 개발의 기반 기능을 기본 제공함 라우팅과 요청 검증 , 여러 저장소 백엔드를 지원하는 세션 및 캐시 기능을"
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "link": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "Hacker News",
+      "one_line": "Hacker News 515점 · 댓글 120개"
+    },
+    {
+      "title": "AI 도입은 조직 설계의 문제다",
+      "link": "https://news.hada.io/topic?id=38312",
+      "source": "GeekNews",
+      "one_line": "AI 사용 강제보다 조직 구조의 변화 가 중요함. 기존 업무 방식과 책임 배분을 그대로 둔 채 AI만 도입하면, 직원의 자율성과 충돌하거나 병목이 다른 단계로 옮겨갈 수 있음 토큰 사용량이 아니라 실제 성과 에 보상"
+    },
+    {
+      "title": "NixOS 26.11",
+      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 165점 · 댓글 69개"
+    },
+    {
+      "title": "Zig, 개선된 부동소수점 파서와 포매터 도입",
+      "link": "https://news.hada.io/topic?id=38290",
+      "source": "GeekNews",
+      "one_line": "Zig의 std.fmt.float 에 새로운 부동소수점 변환 구현 fp 가 병합됨. 기존 API 호환을 목표로 하면서 f64뿐 아니라 다양한 부동소수점 타입을 지원함 구현자가 수행한 벤치마크에서 포매팅은 ryu 대비"
+    }
+  ],
+  "mode": "basic"
+}

@@ -226,5 +226,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-05": {
+    "concepts": [
+      {
+        "name": "컨텍스트 스위칭",
+        "subject": "운영체제",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

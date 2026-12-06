@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-07",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "동기화: 뮤텍스와 세마포어",
+      "subject": "운영체제",
+      "from_news": false,
+      "explanation": [
+        "여러 스레드가 공유 자원에 동시에 접근하면 경쟁 상태가 생겨 결과가 틀어진다",
+        "뮤텍스는 락을 가진 하나만 임계 구역에 들어가게 하는 잠금이다",
+        "세마포어는 정수 카운터로 동시에 N개까지 접근을 허용할 수 있다"
+      ],
+      "interview_question": "뮤텍스와 이진 세마포어의 차이는?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "O/X: 세마포어는 동시에 여러 스레드의 접근을 허용할 수 있다",
+      "answer": "O",
+      "why": "카운터 값만큼 허용한다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-06",
+      "names": [
+        "CPU 스케줄링"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-11-30",
+      "names": [
+        "BFS와 DFS"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-23",
+      "problem": {
+        "id": 23843,
+        "title": "콘센트",
+        "tag": "priority_queue",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "problem": {
+        "id": 21939,
+        "title": "문제 추천 시스템 Version 1",
+        "tag": "tree_set",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "problem": {
+        "id": 22856,
+        "title": "트리 순회",
+        "tag": "trees",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "problem": {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "tag": "trie",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "problem": {
+        "id": 2608,
+        "title": "로마 숫자",
+        "tag": "math",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Show GN: Idiolect – 쓸수록 내 말귀를 알아듣는 1인용 로컬 macOS 음성 입력기 (Swift 6 + Rust + MLX)",
+      "link": "https://news.hada.io/topic?id=38483",
+      "source": "GeekNews",
+      "one_line": "클라우드 전송이나 구독료 없이 Apple Silicon 맥에서 오른쪽 Option 키를 누르고 평소처럼 말하면 커서에 바로 입력되는 로컬 macOS 음성 입력기입니다. (macOS 15+, MIT 라이선스) 1. 한"
+    },
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 53점 · 댓글 13개"
+    },
+    {
+      "title": "Tinybrowser: 브라우저 안에서 직접 실행되는 브라우저",
+      "link": "https://news.hada.io/topic?id=38476",
+      "source": "GeekNews",
+      "one_line": "tinybrowser 는 약 19MB의 단일 Rust 바이너리로 제공되는 실험적 헤드리스 브라우저이며, WebAssembly로 컴파일해 브라우저 안에서도 실행할 수 있음 Chrome DevTools Protocol "
+    },
+    {
+      "title": "Handling dates and times in SQL queries with PostgreSQL",
+      "link": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+      "source": "Hacker News",
+      "one_line": "Hacker News 41점 · 댓글 36개"
+    },
+    {
+      "title": "최첨단 AI 개발 속도를 조절하기 위한 모델 역량 측정",
+      "link": "https://news.hada.io/topic?id=38474",
+      "source": "GeekNews",
+      "one_line": "Anthropic이 사전학습 손실 곡선 을 공개하며, AI 개발 속도를 조절하려면 손실뿐 아니라 학습 후 역량, 감시 회피 능력, AI 연구 가속 정도를 함께 측정해야 한다고 제안함 사전학습 손실 은 모델 역량을 예"
+    }
+  ],
+  "mode": "basic"
+}

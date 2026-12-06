@@ -250,5 +250,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-07": {
+    "concepts": [
+      {
+        "name": "동기화: 뮤텍스와 세마포어",
+        "subject": "운영체제",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-08",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "데드락",
+      "subject": "운영체제",
+      "from_news": false,
+      "explanation": [
+        "두 개 이상의 작업이 서로가 가진 자원을 기다리며 영원히 멈추는 상태다",
+        "상호 배제·점유 대기·비선점·순환 대기 네 조건이 모두 성립할 때 생긴다",
+        "실무에서는 락 획득 순서를 고정하거나 타임아웃을 둬서 예방한다"
+      ],
+      "interview_question": "DB 트랜잭션에서 데드락이 생기는 예와 해결 방법은?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "O/X: 데드락의 네 조건 중 하나만 깨도 데드락을 예방할 수 있다",
+      "answer": "O",
+      "why": "네 조건 모두가 필요조건이기 때문"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-07",
+      "names": [
+        "동기화: 뮤텍스와 세마포어"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-01",
+      "names": [
+        "최단 경로 (다익스트라)"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-24",
+      "problem": {
+        "id": 21939,
+        "title": "문제 추천 시스템 Version 1",
+        "tag": "tree_set",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "problem": {
+        "id": 22856,
+        "title": "트리 순회",
+        "tag": "trees",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "problem": {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "tag": "trie",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "problem": {
+        "id": 2608,
+        "title": "로마 숫자",
+        "tag": "math",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Ask HN: AI \"활용 능력\"은 별 의미가 없을까요?",
+      "link": "https://news.hada.io/topic?id=38581",
+      "source": "GeekNews",
+      "one_line": "지난달 직장에서 여러 목적의 AI 작업 방식 을 공유한 뒤, AI 활용 능력은 별 의미가 없거나 아예 존재하지 않을 수도 있다는 생각이 강해짐 작업 품질은 사용자의 분야 지식 과 모델의 능력 이 거의 전적으로 결정한"
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "Hacker News",
+      "one_line": "Hacker News 384점 · 댓글 84개"
+    },
+    {
+      "title": "Java는 기존 코드를 깨뜨리지 않고 어떻게 진화하는가 [영상]",
+      "link": "https://news.hada.io/topic?id=38571",
+      "source": "GeekNews",
+      "one_line": "Oracle의 Java 언어 아키텍트 Brian Goetz 가 람다, 레코드, 패턴 매칭 등을 사례로 Java에 새 기능을 넣을 때 무엇을 검토하고 어떤 제안을 포기하는지 짚음 메서드 매개변수를 기본적으로 final"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "link": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "one_line": "Hacker News 658점 · 댓글 78개"
+    },
+    {
+      "title": "pg-proxy - Datadog의 오픈소스 PostgreSQL 커넥션 풀러",
+      "link": "https://news.hada.io/topic?id=38570",
+      "source": "GeekNews",
+      "one_line": "여러 앱 세션이 적은 수의 PostgreSQL 연결을 공유 하도록 하는 프록시 트랜잭션이 끝나면 DB 연결을 풀에 돌려줘 다른 세션이 재사용함 독립 실행형 바이너리나 Go 라이브러리 로 사용 가능하며, Go 앱에 내"
+    }
+  ],
+  "mode": "basic"
+}

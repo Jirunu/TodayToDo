@@ -262,5 +262,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-08": {
+    "concepts": [
+      {
+        "name": "데드락",
+        "subject": "운영체제",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

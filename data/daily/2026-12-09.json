@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-09",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "가상 메모리와 페이징",
+      "subject": "운영체제",
+      "from_news": false,
+      "explanation": [
+        "프로세스마다 독립된 가상 주소 공간을 주고, 실제 물리 메모리와는 페이지 테이블로 연결한다",
+        "메모리를 같은 크기의 페이지로 나눠 외부 단편화를 없앤다",
+        "필요한 페이지만 올리고 없으면 페이지 폴트로 디스크에서 가져온다"
+      ],
+      "interview_question": "페이지 폴트가 무엇이고, 너무 자주 일어나면 어떻게 되나요?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "주소 변환을 빠르게 하기 위해 페이지 테이블 일부를 담아 두는 캐시는?",
+      "answer": "TLB",
+      "why": "매번 메모리의 페이지 테이블을 읽지 않게 해 준다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-08",
+      "names": [
+        "데드락"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-02",
+      "names": [
+        "동적 계획법"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-25",
+      "problem": {
+        "id": 22856,
+        "title": "트리 순회",
+        "tag": "trees",
+        "reason": "linked",
+        "level": 12
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "problem": {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "tag": "trie",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "problem": {
+        "id": 2608,
+        "title": "로마 숫자",
+        "tag": "math",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "로컬 LLM으로 개발할 시대가 왔나?",
+      "link": "https://news.hada.io/topic?id=38628",
+      "source": "GeekNews",
+      "one_line": "실제 프런트엔드/백엔드 업무에서 로컬 Qwen4 35B A3B 와 Copilot이 선택한 GPT Terra 6.1을 비교한 결과, 로컬 모델로 대체할 수 있지만 요구사항을 더 명확히 작성해야 했음 응답 생성 속도 는"
+    },
+    {
+      "title": "After the Lead Detonation in Iowa",
+      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "source": "Hacker News",
+      "one_line": "Hacker News 203점 · 댓글 90개"
+    },
+    {
+      "title": "OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황",
+      "link": "https://news.hada.io/topic?id=38624",
+      "source": "GeekNews",
+      "one_line": "OpenRouter의 지난 1년간 처리량은 3,130조 토큰으로 전년 대비 약 25배 늘었고 지출은 약 9배 증가함. 요청 수 증가와 요청당 문맥 길이 확대가 함께 성장을 이끎 11월에 에이전트형 API 키 는 요청"
+    },
+    {
+      "title": "Nano Banana 3",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 747점 · 댓글 368개"
+    },
+    {
+      "title": "Nano Banana 3 - 객체별 정밀 편집과 레이어 분리를 지원하는 이미지 모델",
+      "link": "https://news.hada.io/topic?id=38617",
+      "source": "GeekNews",
+      "one_line": "Google이 이미지 속 개별 객체를 분리하고 편집 하면서 나머지 장면을 유지할 수 있는 나노 바나나 3 를 공개함 한 장의 이미지를 배경, 객체, 텍스트 레이어로 분리 하고, 객체 뒤에 가려져 있던 부분도 채워 줌"
+    }
+  ],
+  "mode": "basic"
+}

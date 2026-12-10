@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-10",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "페이지 교체 알고리즘 (LRU)",
+      "subject": "운영체제",
+      "from_news": false,
+      "explanation": [
+        "메모리가 가득 찼을 때 어떤 페이지를 내보낼지 정하는 방법이다",
+        "LRU는 가장 오래 쓰이지 않은 페이지를 내보내며, 최근에 쓴 것은 또 쓴다는 지역성을 이용한다",
+        "LRU 캐시는 해시맵과 이중 연결 리스트로 O(1)에 구현한다"
+      ],
+      "interview_question": "LRU 캐시를 O(1)로 구현하는 방법을 설명해 보세요.",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "LRU 캐시를 O(1)로 구현할 때 함께 쓰는 두 자료구조는?",
+      "answer": "해시맵, 이중 연결 리스트",
+      "why": "해시맵으로 찾고, 리스트로 사용 순서를 O(1)에 옮긴다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-09",
+      "names": [
+        "가상 메모리와 페이징"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-03",
+      "names": [
+        "그리디"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-26",
+      "problem": {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "tag": "trie",
+        "reason": "linked",
+        "level": 10
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "problem": {
+        "id": 2608,
+        "title": "로마 숫자",
+        "tag": "math",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Hetzner, Better Stack의 서버 접근을 차단하겠다고 위협",
+      "link": "https://news.hada.io/topic?id=38686",
+      "source": "GeekNews",
+      "one_line": "Better Stack에 따르면, Hetzner가 모니터링 트래픽을 네트워크 스캔으로 판단해 일부 서버를 차단 하고 전체 서버까지 차단할 수 있음을 시사함 결정적 문제는 하드웨어 장애보다 운영자의 일방적 차단과 긴급"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 776점 · 댓글 288개"
+    },
+    {
+      "title": "SwiftCrossUI - SwiftUI 스타일로 여러 플랫폼의 네이티브 앱을 만드는 Swift 프레임워크",
+      "link": "https://news.hada.io/topic?id=38698",
+      "source": "GeekNews",
+      "one_line": "SwiftCrossUI 는 UI를 한 번 작성해 macOS, Linux, Windows, iOS, Android, tvOS에서 실행할 수 있는 Swift 기반 네이티브 앱 프레임워크임 SwiftUI와 같은 핵심 패턴"
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "Hacker News",
+      "one_line": "Hacker News 73점 · 댓글 37개"
+    },
+    {
+      "title": "Kimi K3.1 Pro, 모의 기업망 공격 평가에서 Claude Mythos 5와 비슷한 성능 보여",
+      "link": "https://news.hada.io/topic?id=38696",
+      "source": "GeekNews",
+      "one_line": "영국 AI 보안연구소(AISI)가 모의 기업망 3곳 에서 공개 가중치 모델 Kimi K3.1 Pro 를 평가함. 2026년 6월 당시 최상위 비공개 모델이었던 Claude Mythos 5와 비슷한 성적 을 냈으며, "
+    }
+  ],
+  "mode": "basic"
+}

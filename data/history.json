@@ -286,5 +286,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-10": {
+    "concepts": [
+      {
+        "name": "페이지 교체 알고리즘 (LRU)",
+        "subject": "운영체제",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

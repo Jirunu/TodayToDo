@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-12",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "OSI 7계층과 TCP/IP",
+      "subject": "네트워크",
+      "from_news": false,
+      "explanation": [
+        "통신 과정을 물리·데이터링크·네트워크·전송·세션·표현·응용의 7계층으로 나눈 모델이다",
+        "실제 인터넷은 링크·인터넷(IP)·전송(TCP/UDP)·응용(HTTP)의 TCP/IP 4계층을 쓴다",
+        "계층을 나누면 한 계층을 바꿔도 다른 계층에 영향이 적다"
+      ],
+      "interview_question": "브라우저에 URL을 입력하면 일어나는 일을 계층별로 설명해 보세요.",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "IP가 속한 OSI 계층은?",
+      "answer": "네트워크 계층 (3계층)",
+      "why": "주소 지정과 라우팅을 담당한다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-11",
+      "names": [
+        "캐시 메모리와 지역성"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-05",
+      "names": [
+        "컨텍스트 스위칭"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-28",
+      "problem": {
+        "id": 20207,
+        "title": "달력",
+        "tag": "sorting",
+        "reason": "linked",
+        "level": 11
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "GPT-6.3 Astra 출시 - 오디오와 동영상을 직접 이해하고 장시간 작업 모드 추가",
+      "link": "https://news.hada.io/topic?id=38823",
+      "source": "GeekNews",
+      "one_line": "OpenAI가 코딩, 시각 디자인, 전문 업무 역량을 강화한 플래그십 모델 GPT-6.3 Astra 를 공개함. Terminal-Bench 4.1에서 67.3%를 기록했으며, 과제당 비용은 Claude Fable 5"
+    },
+    {
+      "title": "Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies",
+      "link": "https://github.com/fiber-net-gateway/fiber-gateway-cpp",
+      "source": "Hacker News",
+      "one_line": "Hacker News 6점 · 댓글 1개"
+    },
+    {
+      "title": "STOP CSAM 법안을 막아야 한다",
+      "link": "https://news.hada.io/topic?id=38819",
+      "source": "GeekNews",
+      "one_line": "미국 의회가 STOP CSAM 법안 전체를 2027회계연도 국방수권법안(NDAA)에 포함 했으며, 이 법안의 책임 체계는 암호화된 클라우드 미디어까지 전면 검사하도록 요구할 가능성이 있음 정부가 직접 검사를 명령하는"
+    },
+    {
+      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "link": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "source": "Hacker News",
+      "one_line": "Hacker News 55점 · 댓글 50개"
+    },
+    {
+      "title": "Portable Markdown - PDF의 대안",
+      "link": "https://news.hada.io/topic?id=38842",
+      "source": "GeekNews",
+      "one_line": "Portable Markdown 은 Markdown 본문과 스타일, 폰트, 이미지를 하나의 .pmd 텍스트 파일에 담는 문서 형식으로, 어떤 편집기에서도 열 수 있음 페이지 배치 규칙 이 형식에 포함돼 있어 모든 컴"
+    }
+  ],
+  "mode": "basic"
+}

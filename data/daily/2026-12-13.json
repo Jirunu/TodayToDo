@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-13",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "TCP 3-way / 4-way handshake",
+      "subject": "네트워크",
+      "from_news": false,
+      "explanation": [
+        "연결할 때 SYN → SYN+ACK → ACK 세 번 주고받아 양쪽이 보내고 받을 준비가 됐는지 확인한다",
+        "끊을 때는 FIN과 ACK를 양쪽이 따로 주고받아 네 번이 필요하다",
+        "먼저 끊은 쪽은 늦게 도착하는 패킷을 위해 TIME_WAIT 상태로 잠시 기다린다"
+      ],
+      "interview_question": "연결 종료가 3번이 아니라 4번인 이유는?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "3-way handshake에서 서버가 보내는 패킷은?",
+      "answer": "SYN+ACK",
+      "why": "클라이언트 SYN에 응답하면서 자신의 SYN도 함께 보낸다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-12",
+      "names": [
+        "OSI 7계층과 TCP/IP"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-06",
+      "names": [
+        "CPU 스케줄링"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [
+    {
+      "date": "2026-11-29",
+      "problem": {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "tag": "binary_search",
+        "reason": "linked",
+        "level": 9
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "problem": {
+        "id": 21938,
+        "title": "영상처리",
+        "tag": "graph_traversal",
+        "reason": "linked",
+        "level": 9
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
+      "link": "https://news.hada.io/topic?id=38881",
+      "source": "GeekNews",
+      "one_line": "Postgres에서 필요한 데이터만 복제해 DuckDB의 컬럼형 저장소 에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함 월별 매출처럼 많은 행을 집계할 때 쿼리에 필요한 열만 읽어 처리 속도를 높임 기존"
+    },
+    {
+      "title": "Teaching distributed SQLite to agree on what time it is",
+      "link": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 16점 · 댓글 0개"
+    },
+    {
+      "title": "Show HN: P2P ‘인터넷’ 만들기",
+      "link": "https://news.hada.io/topic?id=38873",
+      "source": "GeekNews",
+      "one_line": "PlainWeb 은 중앙 서버 없이 검색 색인, 순위 산정, 검증, 도메인 할당을 노드에 분산하는 Rust 기반 웹 프로젝트임 공식 .plain 네임스페이스 의 내장 페이지와 참여자가 등록하는 비공식 사이트를 구분하"
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 372점 · 댓글 166개"
+    },
+    {
+      "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
+      "link": "https://news.hada.io/topic?id=38885",
+      "source": "GeekNews",
+      "one_line": "BBC Micro 를 개발해 영국 학생 한 세대가 IT를 처음 접하는 데 기여한 Chris Curry가 80세로 별세함 Curry는 1978년 12월 영국 케임브리지에서 Hermann Hauser, Andy Hopp"
+    }
+  ],
+  "mode": "basic"
+}

@@ -1,6 +1,6 @@
 # 개념 아카이브
 
-지금까지 공부한 개념 25개 (×N은 다시 나온 횟수)
+지금까지 공부한 개념 26개 (×N은 다시 나온 횟수)
 
 ## 개념 연결 그래프
 
@@ -11,6 +11,7 @@ graph LR
     n22["TCP 3-way / 4-way handshake"]
     n23["TCP와 UDP"]
     n24["HTTP/1.1, HTTP/2, HTTP/3"]
+    n25["HTTPS와 TLS"]
   end
   subgraph s1 ["알고리즘"]
     n6["시간 복잡도와 Big-O"]
@@ -45,6 +46,7 @@ graph LR
 
 | 날짜 | 개념 | 과목 |
 |---|---|---|
+| [2026-12-16](daily/2026-12-16.md) | HTTPS와 TLS | 네트워크 |
 | [2026-12-15](daily/2026-12-15.md) | HTTP/1.1, HTTP/2, HTTP/3 | 네트워크 |
 | [2026-12-14](daily/2026-12-14.md) | TCP와 UDP | 네트워크 |
 | [2026-12-13](daily/2026-12-13.md) | TCP 3-way / 4-way handshake | 네트워크 |

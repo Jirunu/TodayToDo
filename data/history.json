@@ -346,5 +346,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-15": {
+    "concepts": [
+      {
+        "name": "HTTP/1.1, HTTP/2, HTTP/3",
+        "subject": "네트워크",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

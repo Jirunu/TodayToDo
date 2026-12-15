@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "HTTP/1.1, HTTP/2, HTTP/3",
+      "subject": "네트워크",
+      "from_news": false,
+      "explanation": [
+        "HTTP/1.1은 연결을 재사용하지만 한 연결에서 요청을 순서대로 처리해 앞 요청이 막히면 뒤도 막힌다",
+        "HTTP/2는 한 연결에서 여러 요청을 동시에 보내는 멀티플렉싱과 헤더 압축을 지원한다",
+        "HTTP/3는 UDP 기반 QUIC을 써서 TCP 계층의 막힘까지 없애고 연결 수립이 빠르다"
+      ],
+      "interview_question": "HOL 블로킹이 무엇이고 HTTP/2와 HTTP/3는 이를 어떻게 줄였나요?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "HTTP/3가 사용하는 전송 프로토콜은?",
+      "answer": "QUIC (UDP 기반)",
+      "why": "TCP 대신 UDP 위에 신뢰성을 직접 구현했다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-14",
+      "names": [
+        "TCP와 UDP"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-08",
+      "names": [
+        "데드락"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [],
+  "news": [
+    {
+      "title": "AI 에이전트에게 '망상적(Delusional)' 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
+      "link": "https://news.hada.io/topic?id=39046",
+      "source": "GeekNews",
+      "one_line": "핵심 배경: 왜 '망상적' 프롬프트가 필요한가 기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이 있음 에이전트가 "
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 601점 · 댓글 269개"
+    },
+    {
+      "title": "Ask GN: 한국어 윈도우에서 글자가 깨지는 곳 세 개를 찾았는데, 더 있나요?",
+      "link": "https://news.hada.io/topic?id=39043",
+      "source": "GeekNews",
+      "one_line": "한국어 윈도우(코드페이지 949)에서 실제로 겪고, 같은 날 이 노트북에서 다시 재현해 본 세 가지입니다. BOM 없는 UTF-8 CSV를 cp949로 읽으면 글자가 깨집니다 파이썬 csv 모듈로 「품목,수량 / 볼"
+    },
+    {
+      "title": "Beal's Conjecture Solved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "source": "Hacker News",
+      "one_line": "Hacker News 38점 · 댓글 23개"
+    },
+    {
+      "title": "1994년, 90MHz Pentium에서 초당 30프레임으로 구현한 사진 기반 VR",
+      "link": "https://news.hada.io/topic?id=39040",
+      "source": "GeekNews",
+      "one_line": "VTV (Virtual TV)는 사실적인 3D 세계를 렌더링하는 대신 실제 세계를 촬영한 뒤, 사용자가 바라보는 방향에 맞춰 영상의 왜곡을 보정하는 방식으로 VR을 구현함 고정소수점 기반 2차 다항식 텍스처 매핑 으"
+    }
+  ],
+  "mode": "basic"
+}

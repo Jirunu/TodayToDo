@@ -370,5 +370,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-17": {
+    "concepts": [
+      {
+        "name": "DNS 동작 과정",
+        "subject": "네트워크",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

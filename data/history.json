@@ -382,5 +382,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-18": {
+    "concepts": [
+      {
+        "name": "로드 밸런서 (L4/L7)",
+        "subject": "네트워크",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

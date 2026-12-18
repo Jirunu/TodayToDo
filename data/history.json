@@ -394,5 +394,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-19": {
+    "concepts": [
+      {
+        "name": "CDN",
+        "subject": "네트워크",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

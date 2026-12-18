@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-19",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "CDN",
+      "subject": "네트워크",
+      "from_news": false,
+      "explanation": [
+        "전 세계에 흩어진 엣지 서버에 정적 파일을 캐시해 사용자와 가까운 곳에서 응답한다",
+        "지연 시간을 줄이고 원본 서버의 부하와 트래픽 비용을 줄인다",
+        "파일이 바뀌면 캐시 무효화(purge)나 파일명에 버전을 붙여 갱신한다"
+      ],
+      "interview_question": "CDN에 올린 JS 파일을 수정했는데 사용자에게 옛날 파일이 보이면 어떻게 하나요?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "O/X: CDN은 동적인 API 응답에는 절대 쓸 수 없다",
+      "answer": "X",
+      "why": "짧은 TTL이나 조건부 캐시로 일부 동적 응답도 캐시할 수 있다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-18",
+      "names": [
+        "로드 밸런서 (L4/L7)"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-12",
+      "names": [
+        "OSI 7계층과 TCP/IP"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [],
+  "news": [
+    {
+      "title": "Show GN: Onttle - 설명하면 AI가 관리자와 REST API를 만들어 주는 헤드리스 CMS",
+      "link": "https://news.hada.io/topic?id=39233",
+      "source": "GeekNews",
+      "one_line": "온틀 (Onttle)은 테이블을 정의하면 콘텐츠 입력·발행 화면과 REST API가 함께 만들어지는 헤드리스 CMS입니다. Supabase를 구축하거나 API를 설계하지 않아도 됩니다. 테이블에 컬럼을 추가하면 조회"
+    },
+    {
+      "title": "Long Live Anna's Archive",
+      "link": "https://murugappan.com/long-live-annas-archive/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 681점 · 댓글 195개"
+    },
+    {
+      "title": "Show HN: 이젠 다 쓰레기다 - 빅테크 서비스가 나빠진 사례를 날짜와 출처와 함께 기록한 사이트",
+      "link": "https://news.hada.io/topic?id=39229",
+      "source": "GeekNews",
+      "one_line": "The Enshittification Index 는 사용자가 가입한 뒤 빅테크 서비스가 어떻게 나빠졌는지 날짜와 근거 자료를 붙여 기록하는 사이트임 2005년부터 157개 서비스에서 발생한 478건 의 변경 사례와 "
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 162점 · 댓글 52개"
+    },
+    {
+      "title": "Show GN: RubraSpice: 작고 가벼운 Windows용 네이티브 SPICE 클라이언트",
+      "link": "https://news.hada.io/topic?id=39218",
+      "source": "GeekNews",
+      "one_line": "QEMU/KVM, libvirt, TrueNAS에서 가상 머신을 돌린다면 그 화면에 SPICE로 접속하실 겁니다. Windows에서는 보통 GTK·GLib·GStreamer 런타임이 딸린 virt-viewer를 설치"
+    }
+  ],
+  "mode": "basic"
+}

@@ -406,5 +406,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-20": {
+    "concepts": [
+      {
+        "name": "쿠키, 세션, JWT",
+        "subject": "네트워크",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

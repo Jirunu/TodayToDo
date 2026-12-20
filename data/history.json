@@ -418,5 +418,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-21": {
+    "concepts": [
+      {
+        "name": "인덱스 동작 원리",
+        "subject": "데이터베이스",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

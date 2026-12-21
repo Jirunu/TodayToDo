@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-22",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "트랜잭션과 ACID",
+      "subject": "데이터베이스",
+      "from_news": false,
+      "explanation": [
+        "트랜잭션은 모두 성공하거나 모두 실패해야 하는 작업의 묶음이다",
+        "ACID는 원자성·일관성·격리성·지속성이다",
+        "커밋하면 확정, 롤백하면 시작 전 상태로 되돌린다"
+      ],
+      "interview_question": "계좌 이체 기능에서 트랜잭션이 필요한 이유는?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "커밋된 데이터는 장애가 나도 남아 있어야 한다는 성질은?",
+      "answer": "지속성 (Durability)",
+      "why": "로그를 디스크에 기록해 복구할 수 있게 한다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-21",
+      "names": [
+        "인덱스 동작 원리"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-15",
+      "names": [
+        "HTTP/1.1, HTTP/2, HTTP/3"
+      ]
+    },
+    {
+      "offset": 30,
+      "date": "2026-11-22",
+      "names": [
+        "해시 테이블과 충돌 해결"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [],
+  "news": [
+    {
+      "title": "Claude Opus 5.6과 Sonnet 5.6 - 코딩, 분석, 시각 및 공간 인식 성능을 개선한 AI 모델 출시",
+      "link": "https://news.hada.io/topic?id=39453",
+      "source": "GeekNews",
+      "one_line": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6 을 이전 버전과 동일한 토큰당 가격으로 출시하고, Sonnet 5.6을 무료 플랜의 기본 모델로 채택함 Opus 5.6은 시각 및 공간 인식 능력"
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News",
+      "one_line": "Hacker News 473점 · 댓글 412개"
+    },
+    {
+      "title": "단백질 접힘 전문가가 수학자들에게 전하고 싶은 말",
+      "link": "https://news.hada.io/topic?id=39450",
+      "source": "GeekNews",
+      "one_line": "AlphaFold로 연구 분야가 급변하는 경험을 한 구조생물학자 Mohammed AlQuraishi는 수학자들에게 AI에 맞서기보다 새로운 환경에서 과학을 어떻게 할지 고민할 것 을 권함 AlphaFold2 등장 당"
+    },
+    {
+      "title": "Pi Roam",
+      "link": "https://pi.dev/roam",
+      "source": "Hacker News",
+      "one_line": "Hacker News 495점 · 댓글 143개"
+    },
+    {
+      "title": "Ask HN: 그래서, 대체 뭐가 나아졌나요?",
+      "link": "https://news.hada.io/topic?id=39452",
+      "source": "GeekNews",
+      "one_line": "사내에서는 Claude Code 출시 이후 매일 코딩 AI를 활용해 버그를 대거 수정하고 도구를 새로 만들거나 재설계하면서 사용자 경험이 크게 달라짐 반면 평소 사용하는 제품은 거의 그대로이며, 지난 1년간 눈에 띄"
+    }
+  ],
+  "mode": "basic"
+}

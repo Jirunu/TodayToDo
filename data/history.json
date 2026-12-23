@@ -454,5 +454,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-24": {
+    "concepts": [
+      {
+        "name": "락: 비관적 락과 낙관적 락",
+        "subject": "데이터베이스",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

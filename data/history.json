@@ -478,5 +478,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-26": {
+    "concepts": [
+      {
+        "name": "실행 계획과 쿼리 튜닝",
+        "subject": "데이터베이스",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

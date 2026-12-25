@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-26",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "실행 계획과 쿼리 튜닝",
+      "subject": "데이터베이스",
+      "from_news": false,
+      "explanation": [
+        "EXPLAIN으로 DB가 어떤 인덱스와 순서로 쿼리를 실행할지 확인한다",
+        "풀 테이블 스캔, 파일 정렬, 임시 테이블이 보이면 개선 대상이다",
+        "N+1 문제는 JOIN이나 한 번에 가져오기(fetch join, IN 절)로 해결한다"
+      ],
+      "interview_question": "ORM에서 N+1 문제가 무엇이고 어떻게 해결하나요?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "쿼리의 실행 계획을 확인하는 SQL 명령어는?",
+      "answer": "EXPLAIN",
+      "why": "인덱스 사용 여부와 접근 방식을 보여준다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-25",
+      "names": [
+        "정규화와 반정규화"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-19",
+      "names": [
+        "CDN"
+      ]
+    },
+    {
+      "offset": 30,
+      "date": "2026-11-26",
+      "names": [
+        "트라이"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [],
+  "news": [
+    {
+      "title": "일본 KFC가 앱 회원 최대 약 1,745만 명의 정보 유출 여부를 조사 중",
+      "link": "https://news.hada.io/topic?id=39694",
+      "source": "GeekNews",
+      "one_line": "일본 KFC는 2026년 12월 23일 공식 공지 에서 외부 클라우드 데이터 분석 서비스에 제3자가 무단 접속해 고객 정보 추출 작업을 실행했다고 밝힘 앱 회원 최대 약 1,745만 명 은 조사 대상 규모로, 발표 "
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "Hacker News",
+      "one_line": "Hacker News 339점 · 댓글 212개"
+    },
+    {
+      "title": "Ruby 4.1에서 달라진 점",
+      "link": "https://news.hada.io/topic?id=39682",
+      "source": "GeekNews",
+      "one_line": "Ruby 4.1 에서는 ZJIT가 프로덕션에 쓸 수 있는 수준 에 도달해 실제 워크로드에서 YJIT와 성능을 비교해 선택할 수 있음 Ractor로 새로 생성한 Rails 앱을 렌더링할 수 있지만, 복잡한 앱을 프로덕"
+    },
+    {
+      "title": "Inference Cooperative is AI under users' control",
+      "link": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 110점 · 댓글 34개"
+    },
+    {
+      "title": "오픈 웨이트 AI 모델 입문 가이드 - 모델 선택부터 로컬 실행, API 비용 관리까지",
+      "link": "https://news.hada.io/topic?id=39681",
+      "source": "GeekNews",
+      "one_line": "Claude Code나 Codex 같은 에이전트 하네스와 추론 API 서버, AI 모델 은 각각 독립적으로 선택할 수 있으며, 이를 오픈소스 도구와 오픈 웨이트 모델로 구성하는 방법을 소개 처음이라면 OpenRout"
+    }
+  ],
+  "mode": "basic"
+}

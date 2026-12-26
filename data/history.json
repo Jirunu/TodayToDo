@@ -490,5 +490,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-27": {
+    "concepts": [
+      {
+        "name": "레플리케이션과 샤딩",
+        "subject": "데이터베이스",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

@@ -502,5 +502,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-28": {
+    "concepts": [
+      {
+        "name": "NoSQL과 RDB 비교",
+        "subject": "데이터베이스",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

@@ -514,5 +514,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-29": {
+    "concepts": [
+      {
+        "name": "Redis 캐시 전략",
+        "subject": "데이터베이스",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-29",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "Redis 캐시 전략",
+      "subject": "데이터베이스",
+      "from_news": false,
+      "explanation": [
+        "Redis는 메모리 기반 키-값 저장소로, 자주 읽는 데이터를 캐시해 DB 부하를 줄인다",
+        "Cache-Aside는 캐시에 없으면 DB에서 읽어 넣는 방식이고, Write-Through는 쓸 때 캐시와 DB를 같이 쓴다",
+        "TTL과 만료 정책(LRU 등)으로 메모리를 관리한다"
+      ],
+      "interview_question": "캐시와 DB 데이터가 달라지는 문제를 어떻게 줄이나요?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "캐시에 없을 때만 DB에서 읽어 캐시에 채우는 전략은?",
+      "answer": "Cache-Aside (Lazy Loading)",
+      "why": "필요한 데이터만 캐시에 올라간다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2026-12-28",
+      "names": [
+        "NoSQL과 RDB 비교"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-22",
+      "names": [
+        "트랜잭션과 ACID"
+      ]
+    },
+    {
+      "offset": 30,
+      "date": "2026-11-29",
+      "names": [
+        "이분 탐색"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [],
+  "news": [
+    {
+      "title": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안함",
+      "link": "https://news.hada.io/topic?id=39888",
+      "source": "GeekNews",
+      "one_line": "노벨 물리학상 수상자 제프리 힌튼이 ABC 뉴스 인터뷰 에서 최신 고성능 AI 모델의 가중치 공개를 금지 하되, 소스 코드 공개에는 반대하지 않는다고 밝힘 가중치를 공개하면 악의적인 사용자도 수억 달러에 달하는 초기"
+    },
+    {
+      "title": "Time to DeClaude",
+      "link": "https://de-claude.net/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 451점 · 댓글 84개"
+    },
+    {
+      "title": "Show GN: AI에 붙여 쓰는 한국 데이터 API 3개 (키워드 트렌드, 화장품 랭킹, 쇼핑 순위)",
+      "link": "https://news.hada.io/topic?id=39883",
+      "source": "GeekNews",
+      "one_line": "클로드 같은 AI나 자동화 코드에서 한국 데이터를 바로 불러 쓸 수 있게 만들었습니다. Apify에 올려 뒀고 지금은 3개입니다. 네이버 키워드 트렌드 검색어를 넣으면 검색이 늘었는지 줄었는지 추이가 나와요. 자동완"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 327점 · 댓글 149개"
+    },
+    {
+      "title": "Thinking Machines 안전팀에 합류한 이유",
+      "link": "https://news.hada.io/topic?id=39881",
+      "source": "GeekNews",
+      "one_line": "소수 기업의 ‘기계 신’이 사람과 조직을 대체하는 대신, 각자 자신의 가치와 목표에 맞는 AI 를 두고 주도권을 지키는 길도 있음 AI 개발사가 고객과 같은 시장에 진출하면 고객은 AI 접근권과 모델 성능을 결정할 "
+    }
+  ],
+  "mode": "basic"
+}

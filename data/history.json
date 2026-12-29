@@ -526,5 +526,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-30": {
+    "concepts": [
+      {
+        "name": "REST API 설계",
+        "subject": "백엔드",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

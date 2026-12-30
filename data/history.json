@@ -538,5 +538,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2026-12-31": {
+    "concepts": [
+      {
+        "name": "멱등성",
+        "subject": "백엔드",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

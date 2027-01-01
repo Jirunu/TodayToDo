@@ -562,5 +562,17 @@
     "problem": null,
     "keywords_added": [],
     "usage": {}
+  },
+  "2027-01-02": {
+    "concepts": [
+      {
+        "name": "메시지 큐와 Kafka",
+        "subject": "백엔드",
+        "related": []
+      }
+    ],
+    "problem": null,
+    "keywords_added": [],
+    "usage": {}
   }
 }

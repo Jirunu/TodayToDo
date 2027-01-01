@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-02",
+  "streak": 0,
+  "concepts": [
+    {
+      "name": "메시지 큐와 Kafka",
+      "subject": "백엔드",
+      "from_news": false,
+      "explanation": [
+        "메시지 큐는 보내는 쪽과 받는 쪽을 분리해 비동기로 처리하고 순간 트래픽을 흡수한다",
+        "Kafka는 메시지를 로그로 디스크에 쌓아 두고 파티션으로 나눠 높은 처리량을 낸다",
+        "컨슈머 그룹으로 병렬 처리하며, 같은 파티션 안에서만 순서가 보장된다"
+      ],
+      "interview_question": "주문 완료 후 알림 발송을 메시지 큐로 분리하면 좋은 점은?",
+      "news": null
+    }
+  ],
+  "quiz": [
+    {
+      "question": "O/X: Kafka는 토픽 전체에서 메시지 순서를 보장한다",
+      "answer": "X",
+      "why": "파티션 안에서만 순서가 보장된다"
+    }
+  ],
+  "reviews": [
+    {
+      "offset": 1,
+      "date": "2027-01-01",
+      "names": [
+        "동시성 문제와 해결"
+      ]
+    },
+    {
+      "offset": 7,
+      "date": "2026-12-26",
+      "names": [
+        "실행 계획과 쿼리 튜닝"
+      ]
+    },
+    {
+      "offset": 30,
+      "date": "2026-12-03",
+      "names": [
+        "그리디"
+      ]
+    }
+  ],
+  "problem": null,
+  "pending": [],
+  "news": [
+    {
+      "title": "Show GN: 정적 블로그에 구현한 3D 지구본 기반 개인 여행 사진 지도",
+      "link": "https://news.hada.io/topic?id=40142",
+      "source": "GeekNews",
+      "one_line": "제주도와 해외를 여행하며 쌓인 위치 기반 사진들을 외부 클라우드 앨범에 종속되지 않고 개인 블로그에서 오래 탐색하고 싶어서, GitHub Pages 정적 사이트 위에 3D 지구본 기반 사진 지도를 구현했습니다. (한"
+    },
+    {
+      "title": "Lisp Interpreter in SQL (2025)",
+      "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 59점 · 댓글 1개"
+    },
+    {
+      "title": "Show GN: 유튜브 자막 번역 말투 8종 - 내 LLM으로 다시 번역하는 크롬 확장",
+      "link": "https://news.hada.io/topic?id=40152",
+      "source": "GeekNews",
+      "one_line": "유튜브 영상에 이미 있는 자막(방송자가 올린 자막과 자동 생성 자막)을 내 OpenAI 호환 LLM으로 다시 번역해 영상 위에 띄워 주는 크롬 확장입니다. 크롬 웹 스토어에서 설치한 뒤 확장 패널에 본인 API 주소"
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Hacker News",
+      "one_line": "Hacker News 279점 · 댓글 103개"
+    },
+    {
+      "title": "분석을 꺼도 Codex Desktop이 Git diff 원문을 보냈다는 제보",
+      "link": "https://news.hada.io/topic?id=40130",
+      "source": "GeekNews",
+      "one_line": "리눅스용 Codex Desktop이 분석 기능을 꺼도 Git diff 원문을 분석 서버에 전송 한 사례가 보고됨 작업 전부터 수정돼 있던 파일뿐 아니라 개발자가 대화 도중 직접 만든 Git 미추적 파일 의 내용까지 "
+    }
+  ],
+  "mode": "basic"
+}
